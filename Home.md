@@ -16,4 +16,5 @@ Desarrolladores:
 
 # Páginas
 [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Objetivos-del-proyecto)
+
 [Actores relevantes](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Actores-Relevantes)
