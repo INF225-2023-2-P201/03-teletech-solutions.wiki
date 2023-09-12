@@ -8,5 +8,4 @@ Bienvenidos a la wiki del grupo teletech-solutions!
 
 * [HU](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Historias-de-usuario)
 
-*[Requisitos funcionales]
-
+* [Modelo de Dominio](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Modelo-de-Dominio)
