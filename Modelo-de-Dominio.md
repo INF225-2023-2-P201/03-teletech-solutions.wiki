@@ -1,0 +1,1 @@
+![modelo-de-dominio](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/144397780/c60c9c95-2641-4f60-8cfc-88ff087744d8)
