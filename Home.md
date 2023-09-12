@@ -15,6 +15,6 @@ Desarrolladores:
 * Patricio Salvatierra, Rol: 201930571-9
 
 # Páginas
-[Objetivos del proyecto](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Objetivos-del-proyecto)
+* [Objetivos del proyecto](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Objetivos-del-proyecto)
 
-[Actores relevantes](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Actores-Relevantes)
+* [Actores relevantes](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Actores-Relevantes)
