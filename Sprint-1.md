@@ -3,3 +3,20 @@
 Agregar texto de sprint 1 aquí*
 
 *Agregar explicación de lo que se hizo en cada apartado aquí*
+
+* Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
+En esta demostración de investigación sobre el procesamiento de lenguaje natural (NLP), se exploró el uso de la biblioteca spaCy para analizar texto en español. El objetivo es entender cómo spaCy puede ser útil en un proyecto que involucra el procesamiento de lenguaje natural.
+
+Primero, se instaló la biblioteca spaCy utilizando pip. Luego, se cargó el modelo en español 'es_core_news_sm' para realizar el análisis de texto. A continuación, se realizaron varias demostraciones de cómo spaCy puede analizar y procesar texto:
+
+1. Análisis de una Oración: Se mostró cómo spaCy puede analizar una oración en términos de las palabras individuales que la componen.
+
+2. Análisis de Palabras y Categorización: Se demostró cómo spaCy puede categorizar cada palabra en una oración según su tipo, como verbo, sustantivo, adjetivo, etc.
+
+3. Análisis de Frases: Se mostró cómo spaCy puede dividir un texto en frases. Esto es útil para comprender la estructura de un texto más largo.
+
+4. Identificación de Frases Relevantes: spaCy también puede identificar las palabras o frases más importantes en una oración o texto, lo que puede ser útil para resumir el contenido.
+
+5. Visualización del Análisis: Se utilizó la función displacy de spaCy para visualizar cómo spaCy analiza la estructura gramatical de una oración. Esto proporciona una representación gráfica de las relaciones entre las palabras.
+
+Se seguirá la investigación y se incrementará este código para lograr el código final.
