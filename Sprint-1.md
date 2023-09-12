@@ -4,10 +4,9 @@ Agregar texto de sprint 1 aquí*
 
 *Agregar explicación de lo que se hizo en cada apartado aquí*
 
-* Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
-En esta demostración de investigación sobre el procesamiento de lenguaje natural (NLP), se exploró el uso de la biblioteca spaCy para analizar texto en español. El objetivo es entender cómo spaCy puede ser útil en un proyecto que involucra el procesamiento de lenguaje natural.
+## Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
 
-Primero, se instaló la biblioteca spaCy utilizando pip. Luego, se cargó el modelo en español 'es_core_news_sm' para realizar el análisis de texto. A continuación, se realizaron varias demostraciones de cómo spaCy puede analizar y procesar texto:
+En esta demostración de investigación sobre el procesamiento de lenguaje natural (NLP), se exploró el uso de la biblioteca spaCy para analizar texto en español. El objetivo es entender cómo spaCy puede ser útil en un proyecto que involucra el procesamiento de lenguaje natural. Primero, se instaló la biblioteca spaCy utilizando pip. Luego, se cargó el modelo en español 'es_core_news_sm' para realizar el análisis de texto. A continuación, se realizaron varias demostraciones de cómo spaCy puede analizar y procesar texto:
 
 1. Análisis de una Oración: Se mostró cómo spaCy puede analizar una oración en términos de las palabras individuales que la componen.
 
@@ -19,4 +18,4 @@ Primero, se instaló la biblioteca spaCy utilizando pip. Luego, se cargó el mod
 
 5. Visualización del Análisis: Se utilizó la función displacy de spaCy para visualizar cómo spaCy analiza la estructura gramatical de una oración. Esto proporciona una representación gráfica de las relaciones entre las palabras.
 
-Se seguirá la investigación y se incrementará este código para lograr el código final.
+Se seguirá la investigación y se incrementará este [código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Demo_NPL.ipynb) (Demo_NPL.ipynb) para lograr el código final.
