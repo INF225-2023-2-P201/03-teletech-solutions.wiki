@@ -1,10 +1,10 @@
 * Manipulación del programa:
 
-   *Desarrollar la interfaz gráfica de usuario (GUI) para la configuración de redes.
+   * Desarrollar la interfaz gráfica de usuario (GUI) para la configuración de redes.
 
-   *Implementar las funciones básicas de creación, modificación y eliminación de dispositivos en la red mediante lenguaje natural.
+   * Implementar las funciones básicas de creación, modificación y eliminación de dispositivos en la red mediante lenguaje natural.
 
-   *Integrar bibliotecas de procesamiento de lenguaje natural para interpretar comandos de texto.
+   * Integrar bibliotecas de procesamiento de lenguaje natural para interpretar comandos de texto.
 
 * Ping a otros usuarios:
 • Crear y configurar un comando de texto que empleará el usuario final para realizar ping a otros usuarios.
