@@ -29,4 +29,8 @@ En esta demostración de investigación sobre el procesamiento de lenguaje natur
 Se seguirá la investigación y se incrementará este [código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Demo_NPL.ipynb) (Demo_NPL.ipynb) para lograr el código final.
 
 
-## Ariel Bravo/Patricio Salvatierra:
+## Ariel Bravo/Patricio Salvatierra: Creación de Base de datos y Red local.
+
+En este apartado nos dedicamos a diseñar, crear e implementar una red local con un firewall, un router, dos switch y cuatro ordenadores(Usuarios), una vez creada y configurada la red con las IPs de cada usuario y las subredes a utilizar se creo la base de datos utilizando MySQL donde se alojaran los datos relevantes de los usuarios(IPs, Mascara, número de laptop designado.
+
+Con lo anterior podemos tener una base para trabajar en las peticiones que se realizaran mas adelante
