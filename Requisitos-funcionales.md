@@ -1,4 +1,4 @@
-* Análisis del programa.<br>
+* Análisis del programa.
 
 Genera reportes del estado actual de la red al solicitarlo: 
 
