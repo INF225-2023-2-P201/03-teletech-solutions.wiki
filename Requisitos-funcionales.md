@@ -1,34 +1,41 @@
-* ## Manipulación del programa:
+Manipulación del programa:
+• Desarrollar la interfaz gráfica de usuario (GUI) para la configuración de redes.
+• Implementar las funciones básicas de creación, modificación y eliminación de dispositivos en la red mediante lenguaje natural.
+• Integrar bibliotecas de procesamiento de lenguaje natural para interpretar comandos de texto.
 
-Como usuario final, quiero utilizar un programa sin grandes conocimientos técnicos de redes, para manipular y configurar una red de área local.
+2. Ping a otros usuarios:
+• Crear y configurar un comando de texto que empleará el usuario final para realizar ping a otros usuarios.
+• Implementar la lógica de envío y recepción de paquetes de ping del comando.
+• Mostrar los resultados de los pings en la interfaz de usuario de manera legible.
 
-* ## Ping a otros usuarios:
+3. Denegación de servicio a usuarios de la red:
+• Crear un comando que logre denegar el acceso a la red de un usuario, el comando debe ser mediante lenguaje natural.
+• Implementar el bloqueo de tráfico hacia dispositivos seleccionados.
+• Diseñar un mecanismo de notificación y registro de acciones de bloqueo.
 
-Como usuario final, quiero comprobar si mi computadora está conectada a otro usuario, para comprobar que mi dispositivo está funcionando correctamente.
+4. Análisis del programa:
+• Diseñar un comando de texto para adquirir un análisis de la red actual.
+• Implementar comandos de lenguaje natural para solicitar informes específicos.
+• Presentar los informes de manera legible en la interfaz de usuario.
 
-* ## Denegación de servicio a usuarios de la red:
+5. Reglas de firewall:
+• Desarrollar una sección en la interfaz para definir reglas de firewall mediante un comando que será introducido por el usuario final.
+• Implementar la lógica de filtrado de paquetes basado en las reglas definidas por el lenguaje natural empleado por el usuario.
+• Integrar una lista de dominios permitidos y bloqueados en la configuración.
 
-Como usuario final avanzado, quiero poder denegar el servicio a una persona de la red, para poder manejar situaciones de seguridad de manera efectiva.
+6. Definición de Políticas de Acceso:
+• Diseñar la administración de políticas de acceso.
+• Implementar la asignación de roles y permisos para usuarios en la red.
+• Integrar la autenticación y autorización de usuarios en el sistema.
 
-* ## Análisis del programa:
+7. Definición de roles en la red:
+• Implementar la asignación de roles a usuarios y definir sus privilegios.
+• Hay que asegurar que las acciones de los usuarios estén restringidas según sus roles.
 
-Como Usuario final avanzado, quiero tener el estado de la red pidiendo reportes mediante lenguaje natural, para poder analizar su funcionamiento.
-
-* ## Reglas de firewall:
-
-Como usuario final avanzado, quiero poder crear reglas que limiten el acceso a ciertos dominios de internet a los usuarios de la red, para un mayor control sobre el tráfico de salida y garantizar un uso seguro y productivo de los recursos de  red.
-
-* ## Definición de Políticas de Acceso:
-
-Como Corporativo, quiero que se definan políticas de acceso al programa, para garantizar que el acceso a la red esté correctamente controlado.
-
-* ## Definición de roles en la red:
-
-Como Corporativo, quiero que se definan los roles de los usuarios que utilizarán el programa, para establecer claramente las responsabilidades y niveles de acceso en la red.
-
-* ## Lenguaje natural en las configuraciones:
-
-Como usuario final, quiero un programa que configure y modifique parámetros de redes materializando mis intenciones sobre la red, para realizar cambios y acciones en una red LAN mediante texto.
+8. Lenguaje natural en las configuraciones:
+• Introducir bibliotecas de procesamiento de lenguaje natural para interpretar comandos.
+• Diseñar un motor de traducción de intenciones en comandos de configuración de red. Se puede utilizar redes neuronales.
+• Implementar la integración entre comandos en lenguaje natural y la lógica de configuración.
 
 
 
