@@ -6,7 +6,11 @@
 
 ## Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
 
+En este apartado nos dedicamos a diseñar una interfaz de usuario inicial que permitiera a los usuarios interactuar con nuestra aplicación.
 
+En particular, nuestro enfoque fue crear una disposición de pantalla que permitiera a los usuarios realizar acciones de manera eficiente. Para esto, ideamos una interfaz con un cuadro de texto en la parte izquierda, destinado a la entrada de comandos y configuraciones de red. En la parte derecha, habilitamos un cuadro de respuesta que proporcionaría la retroalimentación del sistema a los usuarios.
+
+En paralelo con el diseño de la GUI, también llevamos a cabo investigaciones exhaustivas sobre cómo integrar la funcionalidad de manipulación de redes en la interfaz gráfica. Reconocemos que esta es una parte crucial de nuestro proyecto y estamos comprometidos en encontrar la mejor manera de hacerlo. 
 
 [código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
 
