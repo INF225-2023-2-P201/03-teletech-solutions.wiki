@@ -1,64 +1,81 @@
-* Manipulación del programa:
+Manipulación del programa:
 
-   * Desarrollar la interfaz gráfica de usuario (GUI) para la configuración de redes.
+o Permite agregar, modificar y eliminar dispositivos de red mediante comandos de
+lenguaje natural. Esta funcionalidad es clave para que los usuarios puedan
+configurar la topología de la red de forma simple e intuitiva.
 
-   * Implementar las funciones básicas de creación, modificación y eliminación de dispositivos en la red mediante lenguaje natural.
+o Interpreta comandos de texto para configurar parámetros de red. Posibilita que
+usuarios no técnicos puedan realizar tareas de configuración avanzadas mediante
+instrucciones en lenguaje natural en lugar de comandos complejos.
 
-   * Integrar bibliotecas de procesamiento de lenguaje natural para interpretar comandos de texto.
+• Ping a otros usuarios:
 
-* Ping a otros usuarios:
+o Envía paquetes ICMP de solicitud (ping) a direcciones IP especificadas. Cumple el
+objetivo principal de la HU de permitir comprobar conectividad entre dispositivos
+de red.
 
-   * Crear y configurar un comando de texto que empleará el usuario final para realizar ping a otros usuarios.
+o Muestra resultados de ping (éxito/fallo, tiempo de respuesta). Provee la función de
+verificar el estado de conexión mediante los resultados reportados.
 
-   * Implementar la lógica de envío y recepción de paquetes de ping del comando.
+• denegación de servicio:
 
-   * Mostrar los resultados de los pings en la interfaz de usuario de manera legible.
+o Permite bloquear tráfico hacia dispositivos de red específicos mediante comando.
+Implementa la capacidad de prevenir acceso a un equipo para casos de seguridad.
 
-* Denegación de servicio a usuarios de la red:
+o Registra en bitácora cuando se realiza un bloqueo. Hace auditoría de las acciones
+de bloqueo para responsabilidad y análisis forense.
 
-   * Crear un comando que logre denegar el acceso a la red de un usuario, el comando debe ser mediante lenguaje natural.
+• Análisis del programa
 
-   * Implementar el bloqueo de tráfico hacia dispositivos seleccionados.
+o Genera reportes del estado actual de la red al solicitarlo. Entrega a los usuarios
+información importante de la red para monitoreo y troubleshooting.
 
-   * Diseñar un mecanismo de notificación y registro de acciones de bloqueo.
+o Admite consultas específicas de la red mediante comandos. Habilidad esencial
+para una exploración profunda por parte de usuarios técnicos.
 
-* Análisis del programa:
+• Reglas de firewall:
 
-   * Diseñar un comando de texto para adquirir un análisis de la red actual.
+o Permite definir reglas de filtrado de tráfico mediante comandos de lenguaje
+natural. Para que los usuarios puedan controlar el acceso a dominios de forma
+intuitiva.
 
-   * Implementar comandos de lenguaje natural para solicitar informes específicos.
+o Implementa filtrado de paquetes de red basado en las reglas definidas. Para poner
+en práctica el control de acceso establecido en las reglas.
 
-   * Presentar los informes de manera legible en la interfaz de usuario.
+o Admite la creación de listas de acceso de dominios permitidos y prohibidos. Como
+una forma simple de aplicar políticas de acceso a nivel de dominios web.
 
-* Reglas de firewall:
+• Definición de políticas de acceso:
 
-   * Desarrollar una sección en la interfaz para definir reglas de firewall mediante un comando que será introducido por el usuario final.
+o Permite definir perfiles de usuario con diferentes roles y permisos. Para
+implementar acceso granular a recursos de red.
 
-   * Implementar la lógica de filtrado de paquetes basado en las reglas definidas por el lenguaje natural empleado por el usuario.
+o Aplica reglas de acceso a recursos de red basadas en roles. Para reforzar las
+políticas de seguridad.
 
-   * Integrar una lista de dominios permitidos y bloqueados en la configuración.
+o Registra todos los intentos de acceso. Para auditoría y detección de anomalías.
 
-* Definición de Políticas de Acceso:
+• Definición de roles en la red:
 
-   * Diseñar la administración de políticas de acceso.
+o Admite la creación de roles con distintos niveles de privilegio. Para segmentar y
+controlar el acceso.
 
-   * Implementar la asignación de roles y permisos para usuarios en la red.
+o Asigna roles específicos a diferentes usuarios. Para implementar el modelo de
+roles.
 
-   * Integrar la autenticación y autorización de usuarios en el sistema.
+o Restringe el acceso a recursos según rol asignado. Para prevenir accesos no
+autorizados.
 
-* Definición de roles en la red:
+• Lenguaje natural en las configuraciones:
 
-   * Implementar la asignación de roles a usuarios y definir sus privilegios.
+o Interpreta comandos en lenguaje natural para configuración. Para facilitar tareas
+complejas a usuarios no técnicos.
 
-   * Hay que asegurar que las acciones de los usuarios estén restringidas según sus roles.
+o Traduce comandos en lenguaje natural a acciones concretas. Como mecanismo
+para operacionalizar el lenguaje natural.
 
-* Lenguaje natural en las configuraciones:
-
-   * Introducir bibliotecas de procesamiento de lenguaje natural para interpretar comandos.
-
-   * Diseñar un motor de traducción de intenciones en comandos de configuración de red. Se puede utilizar redes neuronales.
-
-   * Implementar la integración entre comandos en lenguaje natural y la lógica de configuración.
+o Permite operaciones complejas de configuración mediante lenguaje natural. Para
+cumplir la historia de usuario correspondiente.
 
 
 
