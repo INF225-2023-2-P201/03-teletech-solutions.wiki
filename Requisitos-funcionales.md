@@ -11,8 +11,4 @@ Permite bloquear tráfico hacia dispositivos de red específicos mediante comand
 
 Implementa la capacidad de prevenir acceso a un equipo para casos de seguridad.
 
-* ## Interfaz de usuario.
 
-Debe ser intuitiva y fácil de navegar para usuarios no técnicos:
-
-Busca garantizar que usuarios sin conocimientos técnicos puedan utilizar el sistema sin problemas.
