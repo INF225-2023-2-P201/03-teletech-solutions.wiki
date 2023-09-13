@@ -12,6 +12,8 @@ Bienvenidos a la wiki del grupo teletech-solutions!
 
 * [Requisitos Extra-funcionales](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Requisitos-Extra-funcionales)
 
+* [Riesgos](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Riesgos)
+
 * [Diagrama de Contexto](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Diagrama-de-Contexto)
 
 * [Modelo de Dominio](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Modelo-de-Dominio)
