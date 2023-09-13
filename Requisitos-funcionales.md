@@ -10,7 +10,7 @@ Manipulación del programa:
 
    * Muestra resultados de ping (éxito/fallo, tiempo de respuesta). Provee la función de verificar el estado de conexión mediante los resultados reportados.
 
-• denegación de servicio:
+• Denegación de servicio:
 
    * Permite bloquear tráfico hacia dispositivos de red específicos mediante comando. Implementa la capacidad de prevenir acceso a un equipo para casos de seguridad.
 
