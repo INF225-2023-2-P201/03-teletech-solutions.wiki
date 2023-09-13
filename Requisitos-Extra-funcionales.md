@@ -1,4 +1,4 @@
-## Requisitos para el desarrollo del proyecto.
+## Requisitos extra funcionales para el desarrollo del proyecto.
 
 * Se bloqueará el tráfico hacia dispositivos de red específicos mediante comando, implementando la capacidad de prevenir el acceso a un equipo sin permisos..
 
