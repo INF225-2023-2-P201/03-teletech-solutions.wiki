@@ -9,7 +9,7 @@ red, se desinstala un objeto, se produce un cambio o configuración en la topolo
 
 * Se debe asegurar la seguridad de datos y privacidad de los datos de la configuración.
 
-* Establecer las políticas, solicitudes y configuraciones que se implementarán en el programa
+* Se establecerán políticas, solicitudes y configuraciones que se implementarán en el programa
 para los usuarios finales.
 
 * Se realizarán pruebas y validaciones exhaustivas para verificar el funcionamiento
