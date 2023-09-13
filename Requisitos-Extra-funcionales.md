@@ -1,4 +1,4 @@
-## Análisis del programa.
+## Requisitos para el desarrollo del proyecto.
 
 * Crear una topología de red funcional, considerando al menos un router, dos switches y un
 firewall. Se implementarán 3 usuarios finales a modo de dispositivo final (computador). Esta
