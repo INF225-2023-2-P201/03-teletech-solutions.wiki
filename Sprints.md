@@ -1,5 +1,3 @@
-# Sprint 1:
-
 ![Sprint1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/c4ede783-dce9-41f9-b0ef-de412cb1962b)
 
 *Agregar explicación de lo que se hizo en cada apartado aquí*
