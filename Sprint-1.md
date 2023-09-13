@@ -33,4 +33,4 @@ Se seguirá la investigación y se incrementará este [código](https://github.c
 
 En este apartado nos dedicamos a diseñar, crear e implementar una red local con un firewall, un router, dos switch y cuatro ordenadores(Usuarios), una vez creada y configurada la red con las IPs de cada usuario y las subredes a utilizar se crea una base de datos utilizando MySQL donde se almacenaran los datos relevantes de los usuarios (IPs, Mascara, número de laptop designado).
 
-Con lo anterior podemos tener una base para trabajar en las peticiones que se realizaran mas adelante y ademas se tendrá otro apartado dentro de la base de datos en la cual se almacenaran querys que luego seran utilizadas para la traduccion del lenguaje natural a los comandos cisco.
+Con lo anterior podemos tener una base para trabajar en las peticiones que se realizaran mas adelante y además se tendrá otro apartado dentro de la base de datos en la cual se almacenaran querys que luego serán utilizadas para la traducción del lenguaje natural a los comandos cisco.
