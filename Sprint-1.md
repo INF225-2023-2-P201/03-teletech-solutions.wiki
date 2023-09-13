@@ -31,6 +31,6 @@ Se seguirá la investigación y se incrementará este [código](https://github.c
 
 ## Ariel Bravo/Patricio Salvatierra: Creación de Base de datos y Red local.
 
-En este apartado nos dedicamos a diseñar, crear e implementar una red local con un firewall, un router, dos switch y cuatro ordenadores(Usuarios), una vez creada y configurada la red con las IPs de cada usuario y las subredes a utilizar se creo la base de datos utilizando MySQL donde se alojaran los datos relevantes de los usuarios(IPs, Mascara, número de laptop designado.
+En este apartado nos dedicamos a diseñar, crear e implementar una red local con un firewall, un router, dos switch y cuatro ordenadores(Usuarios), una vez creada y configurada la red con las IPs de cada usuario y las subredes a utilizar se crea una base de datos utilizando MySQL donde se almacenaran los datos relevantes de los usuarios (IPs, Mascara, número de laptop designado).
 
-Con lo anterior podemos tener una base para trabajar en las peticiones que se realizaran mas adelante
+Con lo anterior podemos tener una base para trabajar en las peticiones que se realizaran mas adelante y ademas se tendrá otro apartado dentro de la base de datos en la cual se almacenaran querys que luego seran utilizadas para la traduccion del lenguaje natural a los comandos cisco.
