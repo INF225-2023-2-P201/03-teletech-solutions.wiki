@@ -14,6 +14,3 @@ para los usuarios finales.
 
 * Se realizarán pruebas y validaciones exhaustivas para verificar el funcionamiento
 correcto de cada funcionalidad/comando/configuración que se desee implementar.
-
-* Desarrollo de interfaz de usuario, se busca diseñar una interfaz gráfica intuitiva y amigable
-para los usuarios finales y corporativos.
