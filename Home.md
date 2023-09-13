@@ -1,4 +1,4 @@
-Bienvenidos a la wiki del grupo teletech-solutions! 
+Bienvenidos a la wiki del grupo [teletech-solutions](https://github.com/INF225-2023-2-P201/03-teletech-solutions)!
 
 
 # Páginas
