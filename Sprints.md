@@ -29,3 +29,9 @@ En esta demostración de investigación sobre el procesamiento de lenguaje natur
 5. Visualización del Análisis: Se utilizó la función displacy de spaCy para visualizar cómo spaCy analiza la estructura gramatical de una oración. Esto proporciona una representación gráfica de las relaciones entre las palabras.
 
 Se seguirá la investigación y se incrementará este [código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Demo_NPL.ipynb) (Demo_NPL.ipynb) para lograr el código final.
+
+
+# Sprint 2:
+
+A continuación se muestra el sprint 2 con tareas a realizar:
+![Sprint2](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/2d99c607-340a-4101-ae1c-585e967e6714)
