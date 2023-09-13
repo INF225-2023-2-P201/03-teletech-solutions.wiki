@@ -17,3 +17,7 @@ Bienvenidos a la wiki del grupo teletech-solutions!
 * [Diagrama de Contexto](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Diagrama-de-Contexto)
 
 * [Modelo de Dominio](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Modelo-de-Dominio)
+
+* [Sprint 1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-1)
+
+* [Sprint 1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-2)
