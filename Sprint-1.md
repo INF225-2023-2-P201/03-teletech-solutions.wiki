@@ -12,7 +12,7 @@ En particular, nuestro enfoque fue crear una disposición de pantalla que permit
 
 En paralelo con el diseño de la GUI, también llevamos a cabo investigaciones exhaustivas sobre cómo integrar la funcionalidad de manipulación de redes en la interfaz gráfica. Reconocemos que esta es una parte crucial de nuestro proyecto y estamos comprometidos en encontrar la mejor manera de hacerlo. 
 
-[código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
+* [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
 
 ## Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
 
