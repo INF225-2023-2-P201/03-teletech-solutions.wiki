@@ -18,8 +18,8 @@ Bienvenidos a la wiki del grupo [teletech-solutions](https://github.com/INF225-2
 
 * [Modelo de Dominio](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Modelo-de-Dominio)
 
-* ### [Sprint 1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-1)
+1. [Sprint 1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-1)
 
-* [Sprint 2](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-2)
+2. [Sprint 2](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-2)
 
-* [Sprint 3](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-3)
+3. [Sprint 3](https://github.com/INF225-2023-2-P201/03-teletech-solutions/wiki/Sprint-3)
