@@ -2,7 +2,7 @@
 
 *Agregar explicación de lo que se hizo en cada apartado aquí*
 
-- Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
+- # Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
 
 En este apartado nos dedicamos a diseñar una interfaz de usuario inicial que permitiera a los usuarios interactuar con nuestra aplicación.
 
