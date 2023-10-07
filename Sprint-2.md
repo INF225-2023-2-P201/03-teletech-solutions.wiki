@@ -10,3 +10,16 @@ ola
 
 ---
 ## Investigar bibliotecas de procesamiento de lenguaje natural.
+
+
+---
+### Estructura de la Red
+
+![Red](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/a0601f8d-9f94-40c7-9aed-df26c3a60cc3)
+
+
+1. **Prueba de Conexión Ping**: Pruebas de conectividad utilizando el comando "ping" entre los diferentes computadores de la red. Esto nos permitió verificar que los dispositivos estuvieran conectados y que la comunicación entre ellos funcionara correctamente.
+
+2. **Evaluación del Firewall**: Realizamos una evaluación exhaustiva del firewall de la red. Probamos diferentes configuraciones y reglas para garantizar la seguridad y el control del tráfico de red. Además, comprobamos que el firewall estuviera bloqueando de manera efectiva el tráfico no autorizado.
+
+![Ping](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/0a4c35ab-8ca0-4b02-b274-8db6ad3e2d5a)
