@@ -2,7 +2,7 @@
 
 *Agregar explicación de lo que se hizo en cada apartado aquí*
 
-## Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
+# Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
 
 En este apartado nos dedicamos a diseñar una interfaz de usuario inicial que permitiera a los usuarios interactuar con nuestra aplicación.
 
@@ -12,7 +12,7 @@ En paralelo con el diseño de la GUI, también llevamos a cabo investigaciones e
 
 * [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
 
-## Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
+# Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
 
 En esta demostración de investigación sobre el procesamiento de lenguaje natural (NLP), se exploró el uso de la biblioteca spaCy para analizar texto en español. El objetivo es entender cómo spaCy puede ser útil en un proyecto que involucra el procesamiento de lenguaje natural. Primero, se instaló la biblioteca spaCy utilizando pip. Luego, se cargó el modelo en español 'es_core_news_sm' para realizar el análisis de texto. A continuación, se realizaron varias demostraciones de cómo spaCy puede analizar y procesar texto:
 
