@@ -1,7 +1,7 @@
 ![Sprint1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/c4ede783-dce9-41f9-b0ef-de412cb1962b)
 
 ---
-## Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
+## Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
 
 
 En este apartado nos dedicamos a diseñar una interfaz de usuario inicial que permitiera a los usuarios interactuar con nuestra aplicación.
@@ -13,7 +13,7 @@ En paralelo con el diseño de la GUI, también llevamos a cabo investigaciones e
 * [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
 
 ---
-## Jorge Rojas/Sergio Rojas: Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
+## Investigación para comenzar con los comandos mediante NPL, enfocado al ping a otros usuarios.
 
 En esta demostración de investigación sobre el procesamiento de lenguaje natural (NLP), se exploró el uso de la biblioteca spaCy para analizar texto en español. El objetivo es entender cómo spaCy puede ser útil en un proyecto que involucra el procesamiento de lenguaje natural. Primero, se instaló la biblioteca spaCy utilizando pip. Luego, se cargó el modelo en español 'es_core_news_sm' para realizar el análisis de texto. A continuación, se realizaron varias demostraciones de cómo spaCy puede analizar y procesar texto:
 
@@ -31,7 +31,7 @@ Se seguirá la investigación y se incrementará este [código](https://github.c
 
 
 ---
-## Ariel Bravo/Patricio Salvatierra: Creación de Base de datos y Red local.
+## Creación de Base de datos y Red local.
 
 En este apartado nos dedicamos a diseñar, crear e implementar una red local con un firewall, un router, dos switch y cuatro ordenadores(Usuarios), una vez creada y configurada la red con las IPs de cada usuario y las subredes a utilizar se crea una base de datos utilizando MySQL donde se almacenaran los datos relevantes de los usuarios (IPs, Mascara, número de laptop designado).
 
