@@ -2,7 +2,7 @@ Historias de usuarios:
 
 * Análisis del programa: Como Usuario final avanzado, quiero tener el estado de la red pidiendo reportes mediante lenguaje natural, para poder analizar su funcionamiento.
 
-* Denegación de servicio a usuarios de la red: Como usuario final avanzado, quiero poder denegar el servicio a una persona de la red, para poder manejar situaciones de seguridad de manera efectiva
+* Denegación de servicio a usuarios de la red: Como usuario final avanzado, quiero poder denegar el servicio a una persona de la red, para poder manejar situaciones de seguridad de manera efectiva.
 
 * Ping a otros usuarios: Como usuario final, quiero comprobar si mi computadora está conectada a otro usuario, para comprobar que mi dispositivo está funcionando correctamente.
 
