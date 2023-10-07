@@ -1,7 +1,7 @@
 ![Sprint1](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/c4ede783-dce9-41f9-b0ef-de412cb1962b)
 
 ---
-Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.
+´Gianfranco Rolla/Felipe Rodríguez: Diseños iniciales para realizar un prototipo de interfaz gráfica de usuario.´
 ---
 
 En este apartado nos dedicamos a diseñar una interfaz de usuario inicial que permitiera a los usuarios interactuar con nuestra aplicación.
