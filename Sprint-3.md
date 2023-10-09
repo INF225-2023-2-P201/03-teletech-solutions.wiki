@@ -3,6 +3,7 @@
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/1f4e413e-b538-4773-9142-eb16a5f8427b)
 
 * Se corrige la Task Board de Trello:
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/a39b506c-0513-4cd2-9a7b-2690ea1f899c)
 
 A continuación se muestra el sprint 3 con tareas a realizar:
 
