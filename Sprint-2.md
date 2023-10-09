@@ -10,14 +10,14 @@
 
 ---
 # Desarrollar interfaz gráfica de usuario (GUI).
+* [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
+
 ##  Interfaz de registro
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/452bd56c-f4d0-417c-954e-cd9634800ace)
 
 ## Interfaz de Inicio de Sesión
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/7e9cd800-b926-4905-a477-519842fc53d4)
 
-
-* [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
 
 ---
 # Investigar bibliotecas de procesamiento de lenguaje natural.
