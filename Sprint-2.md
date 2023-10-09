@@ -21,7 +21,7 @@
 # Investigación sobre Bases de Datos
 * Se agrega código SQL al repositorio:
 
-![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/a72c9207-87fe-4192-84c5-2a45ea222b25)
+* [Código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/proyecto_ing_sw.sql)
 
 ---
 # Investigar bibliotecas de procesamiento de lenguaje natural.
