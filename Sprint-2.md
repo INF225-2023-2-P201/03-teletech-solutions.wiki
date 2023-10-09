@@ -25,7 +25,8 @@
 
 ---
 # Investigar bibliotecas de procesamiento de lenguaje natural.
-
+Se comienzan a probar algunas funcionalidades mediante diccionarios:
+* [Código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Diccionario_teletech.ipynb)
 
 ---
 ## Estructura de la Red
