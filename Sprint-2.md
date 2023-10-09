@@ -10,7 +10,7 @@
 
 ---
 # Desarrollar interfaz gráfica de usuario (GUI).
-* [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
+* [Código del proyecto](https://github.com/INF225-2023-2-P201/03-teletech-solutions/tree/main/proyecto_ISW/PHP)
 
 ##  Interfaz de registro
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/452bd56c-f4d0-417c-954e-cd9634800ace)
