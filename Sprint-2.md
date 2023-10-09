@@ -9,22 +9,22 @@
 ![Sprint2](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/2d99c607-340a-4101-ae1c-585e967e6714)
 
 ---
-## Desarrollar interfaz gráfica de usuario (GUI).
-###  Interfaz de registro
+# Desarrollar interfaz gráfica de usuario (GUI).
+##  Interfaz de registro
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/452bd56c-f4d0-417c-954e-cd9634800ace)
 
-### Interfaz de Inicio de Sesión
+## Interfaz de Inicio de Sesión
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/7e9cd800-b926-4905-a477-519842fc53d4)
 
 
 * [Código del prototipo de interfaz](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Prototipo_interfaz.html)
 
 ---
-## Investigar bibliotecas de procesamiento de lenguaje natural.
+# Investigar bibliotecas de procesamiento de lenguaje natural.
 
 
 ---
-### Estructura de la Red
+## Estructura de la Red
 
 ![Red](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/a0601f8d-9f94-40c7-9aed-df26c3a60cc3)
 
