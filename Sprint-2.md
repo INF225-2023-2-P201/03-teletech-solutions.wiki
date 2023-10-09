@@ -19,7 +19,7 @@
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/7e9cd800-b926-4905-a477-519842fc53d4)
 
 # Investigación sobre Bases de Datos
-* Se agrega código SQL al repositorio:
+Se agrega código SQL al repositorio:
 
 * [Código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/proyecto_ing_sw.sql)
 
