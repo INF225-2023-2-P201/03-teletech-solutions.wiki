@@ -1,6 +1,6 @@
 Historias de usuarios:
 
-* Análisis del programa: Como Usuario final avanzado, quiero tener el estado de la red pidiendo reportes mediante lenguaje natural, para poder analizar su funcionamiento.
+* Análisis del programa: Como usuario final avanzado, quiero tener el estado de la red pidiendo reportes mediante lenguaje natural, para poder analizar su funcionamiento.
 
 * Denegación de servicio a usuarios de la red: Como usuario final avanzado, quiero poder denegar el servicio a una persona de la red, para poder manejar situaciones de seguridad de manera efectiva.
 
@@ -15,3 +15,5 @@ Historias de usuarios:
 * Definición de roles en la red: Como Corporativo, quiero que se definan los roles de los usuarios que utilizarán el programa, para establecer claramente las responsabilidades y niveles de acceso en la red.
 
 * Lenguaje natural en las configuraciones: Como usuario final, quiero un programa que configure y modifique parámetros de redes materializando mis intenciones sobre la red, para realizar cambios y acciones en una red LAN mediante texto.
+
+* Sesión de usuario: Como usuario, quiero tener una cuenta de usuario para tener acceso a la configuración e información de la red.
