@@ -3,7 +3,7 @@
 
 # Correciones del Hito 2
 * Se agregan Historias de Usuario en la sección de Issues y en la Wiki:
-![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/1f4e413e-b538-4773-9142-eb16a5f8427b)
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/d98750e2-ccf2-4395-9cc1-11c1f54c4ec0)
 
 * Se corrige la Task Board de Trello:
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/a39b506c-0513-4cd2-9a7b-2690ea1f899c)
