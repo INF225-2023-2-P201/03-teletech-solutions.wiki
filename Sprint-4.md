@@ -1,4 +1,4 @@
-# Sprint Backlog 3
+# Sprint Backlog 4
 
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/db92a421-2236-4702-b42b-f7e10d2b43c2)
 
