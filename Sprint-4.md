@@ -1,6 +1,6 @@
 # Sprint Backlog 4
 
-![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/db92a421-2236-4702-b42b-f7e10d2b43c2)
+![Sprint4](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/194c406e-9962-4c75-853c-f28e6dfaf29c)
 
 
 
