@@ -2,7 +2,7 @@
 
 ![Sprint4](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/194c406e-9962-4c75-853c-f28e6dfaf29c)
 
-
+Sprint centrado en las funcionalidades que tendrá la red a implementar, posiblemente se puedan agregar algunas tareas extras, como la investigación de la implementación de la base de datos con la red.
 
 
 
