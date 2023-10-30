@@ -15,4 +15,9 @@
  
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/0229bd64-eb1f-45bd-8e8a-a1cc3af41cc1)
 
+## Prototipo de lenguaje natural implementado en red de computadores.
+
+* Se crea una red simulada en python usando la librería Networkx, se puede observar el diagrama en el archivo "DEMO2.ipynb" el cual está funcional. Además de crear la red, se crea un diccionario con una serie de frases que serán implementadas en el programa final con la finalidad de interpretar las acciones de los usuarios finales. El código interpreta y tokeniza una frase que se entrega por consola, en este caso especifico se buscó cubrir la HU de "ping a otros usuarios", por ende, las frases deben estar relacionadas con "ping" o "usuarios" para funcionar. 
+* Se adjunta link de video demo: https://www.youtube.com/watch?v=qEfja2i0K9s
+
 
