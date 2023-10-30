@@ -19,5 +19,11 @@
 
 * Se crea una red simulada en python usando la librería Networkx, se puede observar el diagrama en el archivo "DEMO2.ipynb" el cual está funcional. Además de crear la red, se crea un diccionario con una serie de frases que serán implementadas en el programa final con la finalidad de interpretar las acciones de los usuarios finales. El código interpreta y tokeniza una frase que se entrega por consola, en este caso especifico se buscó cubrir la HU de "ping a otros usuarios", por ende, las frases deben estar relacionadas con "ping" o "usuarios" para funcionar. 
 * Se adjunta link de video demo: https://www.youtube.com/watch?v=qEfja2i0K9s
+* Se adjunta link del diagrama de la red y el diccionario creado.
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/104658712/0ec1a9b8-2f36-4927-ab79-9d5f7cad6d9f)
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/104658712/e4860dd8-1bae-4c10-8c68-4da7fc5f69f4)
+
 
 
