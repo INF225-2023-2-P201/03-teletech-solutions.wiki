@@ -4,7 +4,7 @@ Historias de usuarios:
 
 * Denegación de servicio a usuarios de la red: Como usuario final avanzado, quiero poder denegar el servicio a una persona de la red, para poder manejar situaciones de seguridad de manera efectiva.
 
-* Ping a otros usuarios: Como usuario final, quiero comprobar si mi computadora está conectada a otro usuario, para comprobar que mi dispositivo está funcionando correctamente.
+* Ping a otros usuarios: Como usuario, quiero comprobar si mi computadora está conectada a otro usuario, para comprobar que mi dispositivo está funcionando correctamente.
 
 * Reglas de firewall: Como usuario final avanzado, quiero poder crear reglas que limiten el acceso a ciertos dominios de internet a los usuarios de la red, para un mayor control sobre el tráfico de salida y garantizar un uso seguro y productivo de los recursos de la red.
 
