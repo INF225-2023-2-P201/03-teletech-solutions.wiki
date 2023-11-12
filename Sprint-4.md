@@ -1,6 +1,6 @@
 # Sprint Backlog 4
 
-![Sprint4](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/194c406e-9962-4c75-853c-f28e6dfaf29c)
+![Sprint4](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/110255043/0dcc3e8a-af75-4a23-ac07-2e911b73d180)
 
 Sprint centrado en las funcionalidades que tendrá la red a implementar, posiblemente se puedan agregar algunas tareas extras, como la investigación de la implementación de la base de datos con la red.
 
