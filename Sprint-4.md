@@ -41,6 +41,11 @@ Esta función se encargará de activar el servicio a los dispositivos que se les
 
 ![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/87e106dc-34e9-48aa-a312-9d574c08a963)
 
+## Comprobación de pings
+
+Ante la denegación de un servicio también se comprobó que los dispositivos no estuvieran funcionando. En este caso, al denegar el servicio al PC1 ya no puede enviar solicitudes a ningún otro dispositivo.
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/40ee96d4-d5e3-4cfe-baa8-854b39f58d92)
 
 
 
