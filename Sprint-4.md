@@ -6,6 +6,9 @@ Sprint centrado en las funcionalidades que tendrá la red a implementar, posible
 
 # Funciones para la implementación de la red
 
+![Imagen de WhatsApp 2023-11-12 a las 00 59 54_d91f8b92](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/a8a8e52f-fee5-4685-997b-ccf953932cc3)
+
+
 En este sprint se agregaron funciones que permitirán una correcta implementación y funcionamiento de la red establecida. 
 
 ## Verificación de conectividad
