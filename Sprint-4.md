@@ -12,19 +12,31 @@ En este sprint se agregaron funciones que permitirán una correcta implementaci�
 
 Esta función se encargará de verificar el estado de las terminales de la red (PC) y mostrará en pantalla si es que se encuentran activos o inactivos para interactuar en la red.
 
-![Imagen de WhatsApp 2023-11-12 a las 00 59 00_cf24b218](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/1a5d5f26-5a5d-4bf9-9024-bcfa85684939)
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/7f8b507a-8b0c-48e6-a315-8992f6fe478b)
 
-![Imagen de WhatsApp 2023-11-12 a las 00 59 25_6a6263d7](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/ce80d4c4-6996-40ec-a1c4-61b6a424239a)
 
-![Imagen de WhatsApp 2023-11-12 a las 00 59 54_72214b5b](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/bd0b16a3-1cb3-4745-b640-028d3fea6ed2)
-
-![Imagen de WhatsApp 2023-11-12 a las 01 00 32_46ac86e2](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/61551086-5473-4a21-b307-58385723c443)
-
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/ad2416e0-fdab-4deb-bf23-1db12c889650)
 
 
 ## Denegación de servicio
 
+Esta función se encargará de denegar el servicio al dispositivo que se indique.
 
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/0d6a067b-7f08-4e51-ba33-f033e6282423)
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/f476802e-53ea-4449-bdb8-60643868e837)
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/eda8c5f4-dca6-45f2-83f1-87c301b8f0f6)
+
+## Activar servicio
+
+Esta función se encargará de activar el servicio a los dispositivos que se les haya denegado el servicio anteriormente.
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/eda8c5f4-dca6-45f2-83f1-87c301b8f0f6)
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/2510a5dc-1450-41f6-ab44-bf8324615201)
+
+![image](https://github.com/INF225-2023-2-P201/03-teletech-solutions/assets/129812592/87e106dc-34e9-48aa-a312-9d574c08a963)
 
 
 
