@@ -4,3 +4,13 @@
 
 Sprint centrado en configurar y conectar las funcionalidades de ping y denegación de servicios con el frontend a partir de la función correspondiente en el servidor
 
+
+# Retrospectiva
+
+Responder como equipo a las siguientes preguntas:
+
+• ¿Qué se hizo bien durante el desarrollo del proyecto?
+
+• ¿Qué se hizo mal durante el desarrollo del proyecto?
+
+• ¿Qué se debería mantener en el equipo?
