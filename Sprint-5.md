@@ -4,6 +4,8 @@
 
 Sprint centrado en configurar y conectar las funcionalidades de ping y denegación de servicios con el frontend a partir de la función correspondiente en el servidor
 
+* HU 07 Definición de roles en la red: se cierra esta HU por las recomendaciones del profesor en la presentación anterior.
+* HU 02 Denegación de servicio a usuarios de la red: se cierra esta HU en este sprint, debido a que anteriormente no se había cerrado.
 
 # Retrospectiva
 
