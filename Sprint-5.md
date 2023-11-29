@@ -7,6 +7,9 @@ Sprint centrado en configurar y conectar las funcionalidades de ping y denegaci�
 * HU 07 Definición de roles en la red: se cierra esta HU por las recomendaciones del profesor en la presentación anterior.
 * HU 02 Denegación de servicio a usuarios de la red: se cierra esta HU en este sprint, debido a que anteriormente no se había cerrado.
 
+* Se realizan pruebas de conectividad en VLAN:
+[Código](https://github.com/INF225-2023-2-P201/03-teletech-solutions/blob/main/Demo_3_V2.ipynb)
+
 # Retrospectiva
 
 Responder como equipo a las siguientes preguntas:
